@@ -1,6 +1,6 @@
 How to upload the keywords with the value mapping : 
 
-* Run this script in inasafe/safe/definitons.py
+* Run this script in `inasafe/safe/definitions/exposure_classifications.py`
 ```
 import html
 keywords = {}
